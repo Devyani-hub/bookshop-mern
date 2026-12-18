@@ -3,12 +3,14 @@ const mongoose = require('mongoose');
 const cors = require('cors');
 const dotenv = require('dotenv');
 const Book = require('./models/Book');
+const orderRoutes = require('./routes/orderRoutes');
 
 dotenv.config();
 
 const app = express();
 app.use(cors());
 app.use(express.json());
+app.use('/api/orders', orderRoutes);
 
 mongoose
   .connect(process.env.MONGO_URI)
