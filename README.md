@@ -37,6 +37,20 @@ bookshop-mern/
     └── package.json
 ```
 
+## Screenshots
+
+### Book Catalog & Filtering
+![BookHaven Catalog](screenshots/catalog.png)
+
+### Shopping Cart
+![Shopping Cart Drawer](screenshots/cart.png)
+
+### Checkout & Order Confirmation
+![Checkout and Confirmation](screenshots/checkout.png)
+
+### Order History
+![Order History](screenshots/orders.png)
+
 ## Setup and run
 
 ### Requirements
